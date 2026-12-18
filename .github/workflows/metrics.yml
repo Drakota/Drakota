@@ -11,9 +11,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       # Fork of lowlighter/metrics: upstream is unmaintained and its habits plugin breaks on
-      # GitHub's new PushEvent payloads (no commit list). See Drakota/metrics@fix/habits-push-events
+      # GitHub's new PushEvent payloads (no commit list). See Drakota/metrics@master
       - name: Base
-        uses: Drakota/metrics@fix/habits-push-events
+        uses: Drakota/metrics@master
         with:
           filename: base.svg
           debug: yes
@@ -36,7 +36,7 @@ jobs:
           plugin_topics_mode: icons
           plugin_topics_sort: stars
       - name: Side
-        uses: Drakota/metrics@fix/habits-push-events
+        uses: Drakota/metrics@master
         with:
           filename: side.svg
           token: ${{ secrets.METRICS_TOKEN }}
