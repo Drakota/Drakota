@@ -3,12 +3,17 @@ on:
   schedule: [{cron: "0 16 * * *"}]
   workflow_dispatch:
   push: {branches: ["master", "main"]}
+concurrency:
+  group: metrics
+  cancel-in-progress: false
 jobs:
   github-metrics:
     runs-on: ubuntu-latest
     steps:
+      # Fork of lowlighter/metrics: upstream is unmaintained and its habits plugin breaks on
+      # GitHub's new PushEvent payloads (no commit list). See Drakota/metrics@fix/habits-push-events
       - name: Base
-        uses: lowlighter/metrics@latest
+        uses: Drakota/metrics@fix/habits-push-events
         with:
           filename: base.svg
           token: ${{ secrets.METRICS_TOKEN }}
@@ -23,9 +28,6 @@ jobs:
           plugin_languages_colors: github
           plugin_languages_ignored: php, html, css
           plugin_languages_limit: 12
-          plugin_languages_recent_categories: markup, programming
-          plugin_languages_recent_days: 14
-          plugin_languages_recent_load: 300
           plugin_languages_sections: most-used
           plugin_languages_threshold: 0%
           plugin_topics: yes
@@ -33,7 +35,7 @@ jobs:
           plugin_topics_mode: icons
           plugin_topics_sort: stars
       - name: Side
-        uses: lowlighter/metrics@latest
+        uses: Drakota/metrics@fix/habits-push-events
         with:
           filename: side.svg
           token: ${{ secrets.METRICS_TOKEN }}
