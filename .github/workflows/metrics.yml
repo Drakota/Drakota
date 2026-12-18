@@ -16,6 +16,7 @@ jobs:
         uses: Drakota/metrics@fix/habits-push-events
         with:
           filename: base.svg
+          debug: yes
           token: ${{ secrets.METRICS_TOKEN }}
           user: Drakota
           template: "@classic"
