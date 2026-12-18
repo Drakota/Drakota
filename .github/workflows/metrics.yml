@@ -51,3 +51,4 @@ jobs:
           plugin_habits_from: 200
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
+          plugin_ai: yes
