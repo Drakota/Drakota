@@ -12,13 +12,13 @@
                         <path fill-rule="evenodd" d="M8 1.5c-2.363 0-4 1.69-4 3.75 0 .984.424 1.625.984 2.304l.214.253c.223.264.47.556.673.848.284.411.537.896.621 1.49a.75.75 0 01-1.484.211c-.04-.282-.163-.547-.37-.847a8.695 8.695 0 00-.542-.68c-.084-.1-.173-.205-.268-.32C3.201 7.75 2.5 6.766 2.5 5.25 2.5 2.31 4.863 0 8 0s5.5 2.31 5.5 5.25c0 1.516-.701 2.5-1.328 3.259-.095.115-.184.22-.268.319-.207.245-.383.453-.541.681-.208.3-.33.565-.37.847a.75.75 0 01-1.485-.212c.084-.593.337-1.078.621-1.489.203-.292.45-.584.673-.848.075-.088.147-.173.213-.253.561-.679.985-1.32.985-2.304 0-2.06-1.637-3.75-4-3.75zM6 15.25a.75.75 0 01.75-.75h2.5a.75.75 0 010 1.5h-2.5a.75.75 0 01-.75-.75zM5.75 12a.75.75 0 000 1.5h4.5a.75.75 0 000-1.5h-4.5z"/>
                     </svg>
                     Recent coding habits
-                    <small class="h-details">(computed from last 88 commits)</small>
+                    <small class="h-details">(computed from last 102 commits)</small>
                 </h2>
                 <div class="row">
                     <ul class="facts">
                         <li>Uses spaces for indentation</li>
-                        <li>Has approximately 40.6 characters per line of code written</li>
-                        <li>Mostly pushes code around 00:00</li>
+                        <li>Has approximately 41.0 characters per line of code written</li>
+                        <li>Mostly pushes code around 16:00</li>
                         <li>Mostly active on Monday</li>
                     </ul>
                 </div>
@@ -29,23 +29,23 @@
                         <path fill-rule="evenodd" d="M8 0C8.6 4.2 11.8 7.4 16 8C11.8 8.6 8.6 11.8 8 16C7.4 11.8 4.2 8.6 0 8C4.2 7.4 7.4 4.2 8 0ZM8 3.6C7.2 5.6 5.6 7.2 3.6 8C5.6 8.8 7.2 10.4 8 12.4C8.8 10.4 10.4 8.8 12.4 8C10.4 7.2 8.8 5.6 8 3.6Z"/>
                     </svg>
                     AI-assisted development
-                    <small class="h-details">(from 420 commits in 30 repositories)</small>
+                    <small class="h-details">(from 421 commits in 30 repositories)</small>
                 </h2>
                 <section class="column ai">
                     <h3 class="field">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                             <path d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"/>
                         </svg>
-                        25% of commits co-authored with AI
+                        26% of commits co-authored with AI
                     </h3>
-                    <small>107 of 420 recent commits credit an AI agent</small>
+                    <small>108 of 421 recent commits credit an AI agent</small>
                     <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                         <mask id="ai-bar">
                             <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                         </mask>
                         <rect mask="url(#ai-bar)" x="0" y="0" width="460" height="8" fill="#d1d5da"/>
-                        <rect mask="url(#ai-bar)" x="0" y="0" width="113.9047619047619" height="8" fill="#D97757"/>
-                        <rect mask="url(#ai-bar)" x="113.9047619047619" y="0" width="3.2857142857142856" height="8" fill="#8957E5"/>
+                        <rect mask="url(#ai-bar)" x="0" y="0" width="114.7268408551069" height="8" fill="#D97757"/>
+                        <rect mask="url(#ai-bar)" x="114.7268408551069" y="0" width="3.27790973871734" height="8" fill="#8957E5"/>
                     </svg>
                     <div class="field center horizontal-wrap fill-width">
                         <div class="field center no-wrap language">
@@ -53,7 +53,7 @@
                                 <path fill="#D97757" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                             </svg>
                             Claude Code
-                            <small> 104</small>
+                            <small> 105</small>
                         </div>
                         <div class="field center no-wrap language">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -73,7 +73,7 @@
                             Models
                         </h3>
                         <div class="topics fill-width">
-                            <div class="label label-flex" title="71 commits">Claude Opus 5.5 <div class="label-right">71</div></div>
+                            <div class="label label-flex" title="72 commits">Claude Opus 5.5 <div class="label-right">72</div></div>
                         </div>
                     </section>
                     <section>
